@@ -63,3 +63,12 @@ When asked to fix findings, inspect relevant source and make the smallest cohere
 Provide overall assessment, highest-priority findings, responsive and accessibility notes, fixes implemented, checks actually performed, and remaining risks or unverified states.
 
 A review is complete when important issues are corrected and rechecked or clearly documented.
+
+## 7. Screenshot comparison protocol
+
+When comparing screenshots, confirm that the page, content state, viewport dimensions and zoom are comparable. Separate layout differences from browser rendering or content differences. Report findings with location and evidence. Do not infer functionality from a screenshot; use the running interface for interaction checks.
+
+## 8. Distinctiveness review
+
+Check whether the design expresses the project's own brand and content or has fallen into a generic template pattern. Identify repeated visual clichés, unnecessary decoration and components that could be simplified. Recommend a concrete change rather than asking for more visual flair.
+
