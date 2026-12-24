@@ -1,13 +1,13 @@
 name: Bug report
- description: Report a reproducible problem or incorrect skill behaviour
- title: "[Bug]: "
- labels: ["bug"]
- body:
+description: Report a reproducible problem or incorrect skill behaviour
+title: "[Bug]: "
+labels: ["bug"]
+body:
   - type: input
     id: skill
     attributes:
       label: Affected skill or file
-      placeholder: e.g. wordpress-development
+      placeholder: e.g. relevant-skill-name
     validations:
       required: true
   - type: textarea
@@ -27,7 +27,7 @@ name: Bug report
     id: actual
     attributes:
       label: Actual behaviour
-      validations:
+    validations:
       required: true
   - type: textarea
     id: reproduction
