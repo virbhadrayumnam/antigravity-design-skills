@@ -20,7 +20,7 @@ def main() -> int:
         return 2
     available = sorted(p.name for p in source_skills.iterdir() if p.is_dir() and (p / "SKILL.md").is_file())
     if args.list:
-        print("\\n".join(available))
+        print("\n".join(available))
         return 0
     if not args.skills:
         parser.error("provide one or more --skills names unless using --list")
