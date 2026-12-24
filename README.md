@@ -4,9 +4,9 @@ A practical collection of original design and implementation skills for building
 
 **Published by Mitrang Technologies**
 
-## Version 1.2.0
+## Version 1.3.0
 
-This release adds a design orchestrator, reusable quality gates, automated manifest validation and evaluation scenarios. The collection now contains thirteen specialist skills.
+This release adds **Modern Web Guidance**, a framework-independent skill for standards-based HTML, CSS and JavaScript implementation, accessibility, performance, security, SEO and browser compatibility. The collection now contains fourteen skills.
 
 ## Skills
 
@@ -24,6 +24,7 @@ This release adds a design orchestrator, reusable quality gates, automated manif
 | [UI/UX Design](.agents/skills/ui-ux-design/SKILL.md) | Designs interfaces, user flows, navigation, states and responsive behaviour. |
 | [WordPress Design](.agents/skills/wordpress-design/SKILL.md) | Designs WordPress experiences while respecting theme, plugin and CMS architecture. |
 | [Design Review](.agents/skills/design-review/SKILL.md) | Reviews implemented interfaces and guides focused visual and usability improvements. |
+| [Modern Web Guidance](.agents/skills/modern-web-guidance/SKILL.md) | Applies modern web standards across HTML, CSS, JavaScript, accessibility, performance, SEO, security and compatibility. |
 
 ### Specialist
 | Skill | Purpose |
@@ -50,6 +51,7 @@ your-project/
         ├── ui-ux-design/
         ├── wordpress-design/
         ├── design-review/
+        ├── modern-web-guidance/
         ├── ecommerce-design/
         ├── saas-dashboard-design/
         ├── creative-agency-design/
@@ -62,7 +64,7 @@ Copy all skills or only the folders relevant to your project. For a complex requ
 
 For personal, machine-wide installation in the Antigravity App, copy skill folders into `~/.gemini/config/skills/`. The cross-tool Agent Skills location `~/.agents/skills/` is also supported. Workspace installation in `.agents/skills/` is recommended when the skills should be version-controlled and shared with a project team.
 
-Skills can be invoked manually with their slash command in compatible Antigravity surfaces, for example `/design-orchestrator` or `/landing-page`. If you add or edit skills while a session is running, refresh the skill list or start a new conversation. In the Antigravity CLI, use `/skills reload` to reload skills without restarting.
+Skills can be invoked manually with their slash command in compatible Antigravity surfaces, for example `/design-orchestrator`, `/modern-web-guidance` or `/landing-page`. If you add or edit skills while a session is running, refresh the skill list or start a new conversation. In the Antigravity CLI, use `/skills reload` to reload skills without restarting.
 
 ## Shared workflow
 
@@ -77,6 +79,7 @@ Skills can be invoked manually with their slash command in compatible Antigravit
 ## Quality and evaluation
 
 - [Design quality gates](.agents/skills/design-orchestrator/references/design-quality-gates.md)
+- [Modern web implementation reference](.agents/skills/modern-web-guidance/references/modern-web-implementation.md)
 - [Skill evaluation scenarios](tests/skill-evaluations.md)
 - [Manifest validation script](scripts/validate_skills.py)
 
@@ -93,6 +96,7 @@ GitHub Actions runs the same validation when skill files or the validator change
 - Design for the audience, task and content, not decoration alone.
 - Make the visual direction specific to the project.
 - Treat mobile, keyboard use and accessibility as first-class requirements.
+- Prefer semantic, standards-based web platform features and progressive enhancement.
 - Build real interactions with clear feedback and meaningful states.
 - Preserve project conventions and working functionality.
 - Use references to understand desired qualities, not to reproduce protected work.
