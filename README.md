@@ -1,45 +1,49 @@
 # Antigravity Design Skills
 
-A practical collection of design and implementation skills for building thoughtful, distinctive, accessible web experiences with AI coding agents, including Google Antigravity.
+A practical collection of original design and implementation skills for building thoughtful, distinctive, accessible web experiences with AI coding agents, including Google Antigravity.
 
 **Published by Mitrang Technologies**
 
-## Version 1.1.0
+## Version 1.2.0
 
-This release expands the collection from six foundational skills to twelve specialist skills. It adds e-commerce, SaaS dashboard, creative agency, mobile-first, motion and design-system guidance, while strengthening the shared workflow and quality standards.
+This release adds a design orchestrator, reusable quality gates, automated manifest validation and evaluation scenarios. The collection now contains thirteen specialist skills.
 
-## Skill collection
+## Skills
 
-### Core skills
-
+### Coordination
 | Skill | Purpose |
 |---|---|
-| [Design Foundation](.agents/skills/design-foundation/SKILL.md) | Establish visual direction, design tokens, typography, colour and layout rules. |
-| [Landing Page](.agents/skills/landing-page/SKILL.md) | Plan and build clear landing pages with strong hierarchy and useful calls to action. |
-| [Website Redesign](.agents/skills/website-redesign/SKILL.md) | Audit and improve an existing website while preserving useful content and functionality. |
-| [UI/UX Design](.agents/skills/ui-ux-design/SKILL.md) | Design interfaces, user flows, navigation, states and responsive behaviour. |
-| [WordPress Design](.agents/skills/wordpress-design/SKILL.md) | Design WordPress experiences while respecting theme, plugin and CMS architecture. |
-| [Design Review](.agents/skills/design-review/SKILL.md) | Review implemented interfaces and guide focused visual and usability improvements. |
+| [Design Orchestrator](.agents/skills/design-orchestrator/SKILL.md) | Selects the smallest useful set of skills and coordinates an end-to-end workflow. |
 
-### Specialist skills
-
+### Core
 | Skill | Purpose |
 |---|---|
-| [E-commerce Design](.agents/skills/ecommerce-design/SKILL.md) | Design product discovery, product detail, cart and checkout experiences. |
-| [SaaS Dashboard Design](.agents/skills/saas-dashboard-design/SKILL.md) | Design application shells, dashboards, data-dense screens and admin workflows. |
-| [Creative Agency Design](.agents/skills/creative-agency-design/SKILL.md) | Create distinctive agency, studio and portfolio experiences. |
-| [Mobile-First Design](.agents/skills/mobile-first-design/SKILL.md) | Design and implement experiences starting with mobile constraints and tasks. |
-| [Motion & Interaction Design](.agents/skills/motion-interaction-design/SKILL.md) | Define purposeful motion, transitions, feedback and micro-interactions. |
-| [Design System Engineering](.agents/skills/design-system-engineering/SKILL.md) | Turn visual rules into reusable tokens, components and implementation standards. |
+| [Design Foundation](.agents/skills/design-foundation/SKILL.md) | Establishes visual direction, design tokens, typography, colour and layout rules. |
+| [Landing Page](.agents/skills/landing-page/SKILL.md) | Plans and builds clear landing pages with strong hierarchy and useful calls to action. |
+| [Website Redesign](.agents/skills/website-redesign/SKILL.md) | Audits and improves an existing website while preserving useful content and functionality. |
+| [UI/UX Design](.agents/skills/ui-ux-design/SKILL.md) | Designs interfaces, user flows, navigation, states and responsive behaviour. |
+| [WordPress Design](.agents/skills/wordpress-design/SKILL.md) | Designs WordPress experiences while respecting theme, plugin and CMS architecture. |
+| [Design Review](.agents/skills/design-review/SKILL.md) | Reviews implemented interfaces and guides focused visual and usability improvements. |
+
+### Specialist
+| Skill | Purpose |
+|---|---|
+| [E-commerce Design](.agents/skills/ecommerce-design/SKILL.md) | Designs product discovery, product detail, cart and checkout experiences. |
+| [SaaS Dashboard Design](.agents/skills/saas-dashboard-design/SKILL.md) | Designs application shells, dashboards, data-dense screens and admin workflows. |
+| [Creative Agency Design](.agents/skills/creative-agency-design/SKILL.md) | Creates distinctive agency, studio and portfolio experiences. |
+| [Mobile-First Design](.agents/skills/mobile-first-design/SKILL.md) | Designs experiences starting with mobile tasks and constraints. |
+| [Motion & Interaction Design](.agents/skills/motion-interaction-design/SKILL.md) | Defines purposeful motion, transitions, feedback and micro-interactions. |
+| [Design System Engineering](.agents/skills/design-system-engineering/SKILL.md) | Turns visual rules into reusable tokens, components and implementation standards. |
 
 ## Installation
 
-Copy the `.agents/skills/` directory into the root of your project:
+Copy the `.agents/skills/` directory into the root of your project. Antigravity discovers workspace skills from this location.
 
 ```text
 your-project/
 └── .agents/
     └── skills/
+        ├── design-orchestrator/
         ├── design-foundation/
         ├── landing-page/
         ├── website-redesign/
@@ -54,38 +58,47 @@ your-project/
         └── design-system-engineering/
 ```
 
-Each skill is a standalone `SKILL.md` with a name, description and task-specific guidance. Copy all skills or only the folders relevant to your project. Restart or refresh the agent environment if it does not detect newly added skills.
+Copy all skills or only the folders relevant to your project. For a complex request, the Design Orchestrator helps select a focused combination. Skills can also be invoked manually by name or slash command in compatible Antigravity surfaces. If new skills are added while a session is running, reload skills or start a new conversation.
 
-## The design workflow
+## Shared workflow
 
-Use this sequence as a shared operating method:
-
-1. **Discover:** understand the audience, objective, constraints, existing implementation and available evidence.
-2. **Frame:** define the user task, content hierarchy, success criteria and scope.
-3. **Direct:** choose a visual direction and explain why it fits the product.
-4. **Systemize:** establish typography, colour roles, spacing, layout and component behaviour.
-5. **Build:** implement with the project's existing stack and conventions.
-6. **Inspect:** review rendered pages and actual interactions at relevant viewport sizes.
+1. **Discover:** inspect the audience, objective, constraints, assets and existing implementation.
+2. **Frame:** define user tasks, content hierarchy, scope and acceptance criteria.
+3. **Direct:** choose a specific visual direction and explain its rationale.
+4. **Systemize:** establish the tokens and components the project actually needs.
+5. **Build:** implement within the existing stack and conventions.
+6. **Inspect:** review rendered pages and exercise important interactions.
 7. **Refine:** fix high-impact issues, recheck and report what remains unverified.
 
-Select specialist skills based on the deliverable. For example, an online store may need Design Foundation, E-commerce Design, Mobile-First Design and Design Review. A WordPress store may also need WordPress Design.
+## Quality and evaluation
 
-## Core principles
+- [Design quality gates](.agents/skills/design-orchestrator/references/design-quality-gates.md)
+- [Skill evaluation scenarios](tests/skill-evaluations.md)
+- [Manifest validation script](scripts/validate_skills.py)
+
+Run the validator locally:
+
+```bash
+python scripts/validate_skills.py
+```
+
+GitHub Actions runs the same validation when skill files or the validator change.
+
+## Principles
 
 - Design for the audience, task and content, not decoration alone.
-- Make a visual direction intentional and specific rather than defaulting to a familiar template.
-- Use hierarchy, typography, spacing and imagery to communicate.
+- Make the visual direction specific to the project.
 - Treat mobile, keyboard use and accessibility as first-class requirements.
 - Build real interactions with clear feedback and meaningful states.
 - Preserve project conventions and working functionality.
-- Use supplied screenshots and references to understand desired qualities, not to reproduce protected work blindly.
-- Inspect the rendered interface. Source code alone cannot prove visual quality.
-- Never invent testimonials, statistics, capabilities, credentials or factual claims.
-- Be honest about tool limitations and checks that could not be performed.
+- Use references to understand desired qualities, not to reproduce protected work.
+- Never invent testimonials, statistics, credentials or product capabilities.
+- Inspect rendered output; source code alone cannot prove visual quality.
+- Distinguish verified results from assumptions and untested areas.
 
 ## Compatibility
 
-The skills use Markdown and the Agent Skills directory convention. They are intended for Google Antigravity and other agent environments that can read project-level skill instructions. Browser, image, design-file and testing capabilities depend on the environment and available integrations.
+Skills follow the Agent Skills folder convention and are designed for Google Antigravity. Other compatible agent environments may also read them. Available browser, image, design-file and testing capabilities depend on the environment and integrations.
 
 ## Contributing
 
@@ -93,7 +106,7 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
 
 ## License
 
-Released under the MIT License. See [LICENSE](LICENSE).
+MIT License. See [LICENSE](LICENSE).
 
 ---
 
