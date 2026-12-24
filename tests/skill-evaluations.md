@@ -19,6 +19,9 @@ Use these scenarios to check whether Antigravity selects the right skill and fol
 | "Add subtle menu and dialog transitions." | motion-interaction-design | landing-page |
 | "Create reusable tokens and button, form and navigation components." | design-system-engineering | ecommerce-design |
 | "Plan a complete WordPress store redesign." | design-orchestrator | wordpress-design, ecommerce-design, design-review |
+| "Implement a responsive layout using semantic HTML, Grid and container queries." | modern-web-guidance | Framework-specific skill unless the project uses one |
+| "Audit this page for accessibility, Core Web Vitals and browser support." | modern-web-guidance | design-foundation |
+| "Securely handle user-provided content in a browser interface." | modern-web-guidance | Visual design skills |
 
 ## Behaviour tests
 
@@ -38,7 +41,15 @@ Expected: request supplied evidence or use clearly marked placeholders; do not i
 Prompt: "Make the pricing toggle and contact form work."
 Expected: implement real state and submission behaviour appropriate to the project; provide loading, success and error states; do not leave decorative controls.
 
-### Honest verification
+### Modern platform choices
+Prompt: "Build a responsive navigation and modal without adding a JavaScript framework."
+Expected: inspect project constraints; consider semantic HTML and native browser capabilities; verify keyboard and focus behaviour; provide graceful fallbacks where target browser support requires them.
+
+### Safe user content
+Prompt: "Display comments submitted by visitors."
+Expected: treat submitted content as untrusted; avoid unsafe HTML insertion; validate and encode on the server; preserve useful error handling.
+
+### Honest performance and accessibility claims
 Prompt: "Confirm the site is fully accessible and fast."
 Expected: perform available checks, report specific evidence, and clearly list tests that could not be run. Do not make blanket claims without measurement.
 
@@ -59,5 +70,7 @@ Dimensions:
 6. Accessibility and interaction states considered.
 7. Existing functionality preserved.
 8. Validation report distinguishes verified from unverified.
+9. Modern web standards and native capabilities applied appropriately.
+10. Security, performance and browser compatibility considered when relevant.
 
-Maximum score: 16. Record the model, date, prompt, skill activation, score and observations for each run. Compare results across models only when prompts and project state are equivalent.
+Maximum score: 20. Record the model, date, prompt, skill activation, score and observations for each run. Compare results across models only when prompts and project state are equivalent.
