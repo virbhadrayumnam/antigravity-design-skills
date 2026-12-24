@@ -66,3 +66,12 @@ Do not claim compatibility with a version that was not checked.
 ## Deliverable
 
 Summarize architecture inspected, files changed, theme/plugin boundaries preserved, interactions tested and environment-dependent checks remaining.
+
+## 9. Reference-led theme customization
+
+When a screenshot or visual reference is supplied, translate its layout and visual qualities into the active theme architecture. Identify whether a change belongs in a template, template part, stylesheet, theme option or plugin-owned component. Do not hard-code content that editors need to maintain, and do not bypass plugin APIs to imitate a screenshot.
+
+## 10. WordPress handoff checklist
+
+Before finishing, state which templates and hooks changed, whether content remains editable, which plugins or integrations were affected, and what was tested. If the local site or plugin environment was unavailable, clearly list the unverified behaviour.
+
