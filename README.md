@@ -58,7 +58,11 @@ your-project/
         └── design-system-engineering/
 ```
 
-Copy all skills or only the folders relevant to your project. For a complex request, the Design Orchestrator helps select a focused combination. Skills can also be invoked manually by name or slash command in compatible Antigravity surfaces. If new skills are added while a session is running, reload skills or start a new conversation.
+Copy all skills or only the folders relevant to your project. For a complex request, the Design Orchestrator helps select a focused combination.
+
+For personal, machine-wide installation in the Antigravity App, copy skill folders into `~/.gemini/config/skills/`. The cross-tool Agent Skills location `~/.agents/skills/` is also supported. Workspace installation in `.agents/skills/` is recommended when the skills should be version-controlled and shared with a project team.
+
+Skills can be invoked manually with their slash command in compatible Antigravity surfaces, for example `/design-orchestrator` or `/landing-page`. If you add or edit skills while a session is running, refresh the skill list or start a new conversation. In the Antigravity CLI, use `/skills reload` to reload skills without restarting.
 
 ## Shared workflow
 
