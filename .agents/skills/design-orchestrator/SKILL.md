@@ -40,7 +40,9 @@ Load only the skills needed for the current task:
 | Accessibility, performance, SEO or browser compatibility review | `modern-web-guidance` | `design-review` |
 | Quality audit or final review | `design-review` | The skill responsible for the affected experience |
 
-Use a platform skill when the platform affects implementation. Do not assume WordPress, WooCommerce, a framework, a builder or a plugin is present; inspect first. Use `modern-web-guidance` for web-platform implementation decisions, not as a replacement for platform-specific architecture guidance.
+Use a platform skill when the platform affects implementation. `wordpress-design` is an opt-in CMS adapter, not a default skill for general web work. Activate it only when repository inspection or the user's request confirms WordPress-specific work. Do not assume WordPress, WooCommerce, a framework, a builder or a plugin is present; inspect first. Use `modern-web-guidance` for web-platform implementation decisions, not as a replacement for platform-specific architecture guidance.
+
+For overlapping skills, follow [`references/skill-precedence.md`](references/skill-precedence.md). Project constraints and platform correctness remain authoritative; design foundation owns visual intent, design-system engineering formalizes reusable tokens, modern-web guidance owns browser standards and accessibility checks, and task specialists own domain-specific outcomes. Add mobile, motion and review skills only when their distinct concerns are in scope.
 
 ## 3. Follow the shared workflow
 
