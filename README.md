@@ -45,9 +45,21 @@ This release adds **Modern Web Guidance**, a framework-independent skill for sta
 | [Motion & Interaction Design](.agents/skills/motion-interaction-design/SKILL.md) | Defines purposeful motion, transitions, feedback and micro-interactions. |
 | [Design System Engineering](.agents/skills/design-system-engineering/SKILL.md) | Turns visual rules into reusable tokens, components and implementation standards. |
 
+## Skill precedence and composition
+
+The Design Orchestrator selects the smallest useful set of skills. When multiple skills apply, use the [skill precedence guide](.agents/skills/design-orchestrator/references/skill-precedence.md) to resolve ownership and conflicts.
+
+Key rules:
+- Project instructions and existing architecture remain authoritative.
+- Task specialists own the requested page or product outcome.
+- Design Foundation defines visual intent; Design System Engineering formalizes reusable tokens and components.
+- Modern Web Guidance owns browser-platform standards, accessibility, performance, security, SEO and compatibility.
+- Mobile-First and Motion skills add focused guidance only when those concerns are in scope.
+- WordPress Design is an opt-in CMS adapter, not a default requirement for general web projects.
+
 ## Installation
 
-Copy the `.agents/skills/` directory into the root of your project. Antigravity discovers workspace skills from this location.
+For a quick trial, copy selected skill folders into your project's `.agents/skills/` directory. For repeatable team use, pin a repository tag or commit and use the sync helper below.
 
 ```text
 your-project/
@@ -70,6 +82,26 @@ your-project/
 ```
 
 Copy all skills or only the folders relevant to your project. For a complex request, the Design Orchestrator helps select a focused combination.
+
+### Repeatable installation and updates
+
+Clone or check out this repository at an exact release tag or commit, then run the installer from that checkout:
+
+```bash
+git clone https://github.com/virbhadrayumnam/antigravity-design-skills.git
+cd antigravity-design-skills
+git checkout <release-tag-or-commit>
+python scripts/install_skills.py --source . --dest ../your-project --project-root \
+  --skills design-orchestrator design-foundation modern-web-guidance
+```
+
+To list available skills:
+
+```bash
+python scripts/install_skills.py --source . --dest . --list
+```
+
+The installer copies only the named skills, including their reference files, and refuses to overwrite existing destination folders. Review changes before updating an installed skill. Record the source tag or commit in your project documentation or dependency notes so teammates can reproduce the same skill set. The script does not fetch or select a Git ref for you; pin the checkout with Git before running it.
 
 For personal, machine-wide installation in the Antigravity App, copy skill folders into `~/.gemini/config/skills/`. The cross-tool Agent Skills location `~/.agents/skills/` is also supported. Workspace installation in `.agents/skills/` is recommended when the skills should be version-controlled and shared with a project team.
 
