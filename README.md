@@ -4,7 +4,16 @@ A practical collection of original design and implementation skills for building
 
 **Published by Mitrang Technologies**
 
-## Version 1.3.0
+## Part of Mitrang Open Source
+
+This repository is part of **Mitrang Open Source**, a collection of practical, independently maintained resources from [Mitrang Technologies](https://mitrang.com/).
+
+Explore the companion project: [Codex Development Skills](https://github.com/virbhadrayumnam/codex-development-skills).
+
+The projects share contribution and quality principles, but maintain separate scopes, release versions and compatibility claims.
+
+
+## Version 1.3.1
 
 This release adds **Modern Web Guidance**, a framework-independent skill for standards-based HTML, CSS and JavaScript implementation, accessibility, performance, security, SEO and browser compatibility. The collection now contains fourteen skills.
 
