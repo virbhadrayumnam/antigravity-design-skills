@@ -1,8 +1,8 @@
 name: Feature request
- description: Suggest a skill, workflow or documentation improvement
- title: "[Enhancement]: "
- labels: ["enhancement"]
- body:
+description: Suggest a skill, workflow or documentation improvement
+title: "[Enhancement]: "
+labels: ["enhancement"]
+body:
   - type: textarea
     id: problem
     attributes:
