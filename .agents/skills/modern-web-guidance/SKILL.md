@@ -135,6 +135,10 @@ Never state that a site is fully accessible, secure, compatible or performant ba
 - For other CMSs and frameworks, follow their official conventions and current documentation.
 - Do not impose a framework on a static site or introduce a new stack without a clear requirement.
 
+## Supporting reference
+
+Use [`references/modern-web-implementation.md`](references/modern-web-implementation.md) for a concise decision table and practical HTML, CSS, JavaScript, performance and verification checks. Confirm version-sensitive details against current official documentation.
+
 ## Deliverable
 
 Summarize the implementation choices, standards or browser features used, files changed, checks actually performed and remaining compatibility or verification limits.
