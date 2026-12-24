@@ -61,3 +61,12 @@ If a complete test is not possible, state the unverified areas.
 ## Deliverable
 
 Report audit findings, prioritized plan, implemented changes, preserved functionality, files touched and verification performed. List known regressions or remaining risks.
+
+## 8. Reference-driven redesign
+
+When the user provides a screenshot or reference site, extract the intended qualities and translate them into an original design direction. Keep the existing site's real content, brand identity and functional requirements in view. Do not copy another site's logo, text, unique artwork or complete distinctive composition. Record which reference qualities informed the direction and which elements were deliberately adapted.
+
+## 9. Regression discipline
+
+After changing a shared component, inspect every known template that uses it. Keep a short before/after checklist for navigation, forms, content editing, commerce and other critical workflows. Do not mark a regression check complete without opening or exercising the affected experience.
+
