@@ -13,7 +13,7 @@ Explore the companion project: [Codex Development Skills](https://github.com/vir
 The projects share contribution and quality principles, but maintain separate scopes, release versions and compatibility claims.
 
 
-## Version 1.3.1
+## Version 1.4.0
 
 This release adds **Modern Web Guidance**, a framework-independent skill for standards-based HTML, CSS and JavaScript implementation, accessibility, performance, security, SEO and browser compatibility. The collection now contains fourteen skills.
 
@@ -101,7 +101,7 @@ To list available skills:
 python scripts/install_skills.py --source . --dest . --list
 ```
 
-The installer copies only the named skills, including their reference files, and refuses to overwrite existing destination folders. Review changes before updating an installed skill. Record the source tag or commit in your project documentation or dependency notes so teammates can reproduce the same skill set. The script does not fetch or select a Git ref for you; pin the checkout with Git before running it.
+The installer copies only the named skills, including their reference files, and refuses to overwrite existing destination folders by default. To intentionally upgrade selected skills, first pin/check out the desired release or commit, review your existing local changes, then run the same command with `--force`. **Warning:** `--force` deletes and replaces the destination folders for the selected skills, including local edits inside those folders. Back up or commit local changes first. Record the source tag or commit in your project documentation so teammates can reproduce the same skill set. The script does not fetch or select a Git ref for you; pin the checkout with Git before running it.
 
 For personal, machine-wide installation in the Antigravity App, copy skill folders into `~/.gemini/config/skills/`. The cross-tool Agent Skills location `~/.agents/skills/` is also supported. Workspace installation in `.agents/skills/` is recommended when the skills should be version-controlled and shared with a project team.
 
