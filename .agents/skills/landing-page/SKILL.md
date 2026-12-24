@@ -58,3 +58,12 @@ Inspect desktop and narrow mobile layouts. Verify links, forms, menus, anchors a
 ## Deliverable
 
 Provide page structure, final or placeholder copy, design decisions, files changed, working interactions and a responsive/accessibility review. Identify missing content or evidence.
+
+## 8. Reference and differentiation check
+
+Use supplied references to understand the desired level of craft, tone, density or composition. Do not trace a competitor page. Identify what should be different for this brand, audience and offer. Avoid generic hero formulas when a more direct content-led composition would communicate better.
+
+## 9. Conversion integrity
+
+Do not use fake countdowns, fabricated scarcity, preselected paid extras, misleading button labels or hidden costs. A conversion improvement must preserve informed choice and accurately describe the next step.
+
