@@ -81,3 +81,12 @@ Review a representative page. Check heading hierarchy, readability on narrow scr
 ## Deliverable
 
 Summarize the visual direction, tokens and layout rules, files changed, assumptions and remaining design decisions. Include a concise validation note.
+
+## 8. Reference-led art direction
+
+When the user supplies screenshots, websites or visual references, inspect them for specific qualities such as composition, density, typography, image treatment, colour relationships and interaction cues. Separate the qualities the user wants from details that should remain original. Do not reproduce logos, proprietary copy, distinctive illustrations or a complete protected layout as a shortcut. If several references conflict, identify the conflict and prioritize the user's stated goal.
+
+## 9. Anti-generic quality check
+
+Before implementation, name at least two design decisions that make this direction appropriate to this particular product. Avoid defaulting to the same hero, gradient, rounded-card grid or icon treatment on every project. Use a pattern only when it supports the content or task.
+
