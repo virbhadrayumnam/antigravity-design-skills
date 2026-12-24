@@ -36,9 +36,11 @@ Load only the skills needed for the current task:
 | Mobile-focused experience | `mobile-first-design` | The relevant page or product skill |
 | Animation and feedback | `motion-interaction-design` | `ui-ux-design`, `design-review` |
 | Shared component library | `design-system-engineering` | `design-foundation`, `ui-ux-design` |
+| HTML, CSS or JavaScript implementation quality | `modern-web-guidance` | Relevant page, platform or product skill |
+| Accessibility, performance, SEO or browser compatibility review | `modern-web-guidance` | `design-review` |
 | Quality audit or final review | `design-review` | The skill responsible for the affected experience |
 
-Use a platform skill when the platform affects implementation. Do not assume WordPress, WooCommerce, a framework, a builder or a plugin is present; inspect first.
+Use a platform skill when the platform affects implementation. Do not assume WordPress, WooCommerce, a framework, a builder or a plugin is present; inspect first. Use `modern-web-guidance` for web-platform implementation decisions, not as a replacement for platform-specific architecture guidance.
 
 ## 3. Follow the shared workflow
 
@@ -67,6 +69,8 @@ When users provide screenshots or websites:
 - Preserve working features, content, URLs, data models and integrations.
 - Reuse existing dependencies and conventions.
 - Avoid unrelated refactors and unnecessary packages.
+- Prefer semantic HTML, progressive enhancement and native browser capabilities where suitable.
+- Apply accessibility, performance, security and compatibility guidance proportionate to the task.
 - Make interactions functional, not decorative.
 - Do not invent content, metrics, testimonials, credentials or product capabilities.
 - Never claim a browser, screenshot, accessibility or performance check was performed if it was not.
@@ -80,10 +84,11 @@ Before calling the work complete, check:
 - Layouts adapt to relevant viewport sizes.
 - Interactive controls have meaningful states and work as labelled.
 - Keyboard access, focus, contrast and reduced motion are considered.
+- Semantic structure and browser compatibility are appropriate.
 - Existing functionality and project conventions remain intact.
 - Remaining assumptions and unverified areas are disclosed.
 
-Use the detailed checklist in `references/design-quality-gates.md` when a full review is warranted.
+Use the detailed checklist in `references/design-quality-gates.md` when a full review is warranted. Use `modern-web-guidance` and its implementation reference for deeper web-platform checks.
 
 ## 7. Report clearly
 
