@@ -56,3 +56,12 @@ If usability testing is available, define a task and observe completion. Otherwi
 ## Deliverable
 
 Document user goal, flow, screen structure, interaction states, accessibility considerations, implementation changes and validation status. Highlight unresolved product questions.
+
+## 9. Evidence and design rationale
+
+For important interface decisions, connect the choice to a user task, supplied evidence or a clearly stated assumption. Do not present a heuristic opinion as a user research finding. When references are supplied, extract interaction and hierarchy principles rather than copying their visual identity.
+
+## 10. Interaction acceptance criteria
+
+For each critical flow, define what a successful completion looks like, what errors can occur, how users recover and what state is persisted. Use these criteria to verify the implementation rather than relying on a static visual review.
+
