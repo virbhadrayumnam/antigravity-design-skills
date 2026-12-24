@@ -28,6 +28,7 @@ Use this checklist for substantial pages, flows, redesigns and component systems
 - [ ] Navigation and controls work with touch and keyboard.
 - [ ] Dense data has a deliberate small-screen presentation.
 - [ ] Fixed and sticky elements do not cover content or focus.
+- [ ] Layout responds to content and available space, not only named device widths.
 
 ## Interaction and states
 
@@ -37,6 +38,7 @@ Use this checklist for substantial pages, flows, redesigns and component systems
 - [ ] Destructive actions are clear and appropriately guarded.
 - [ ] Keyboard focus is visible and logical.
 - [ ] Status is not communicated by colour alone.
+- [ ] Essential tasks remain usable without optional scripting where practical.
 
 ## Accessibility and motion
 
@@ -45,6 +47,20 @@ Use this checklist for substantial pages, flows, redesigns and component systems
 - [ ] Images and non-text controls have meaningful accessible names.
 - [ ] Reduced-motion preferences are respected.
 - [ ] Essential information and functionality do not depend on hover or animation.
+- [ ] Keyboard interaction and focus management are checked for key flows.
+- [ ] Automated accessibility scans are not treated as complete proof.
+
+## Modern web implementation
+
+- [ ] HTML uses semantic elements and valid, understandable structure.
+- [ ] CSS uses resilient layout techniques and avoids brittle overrides.
+- [ ] JavaScript is proportionate and uses appropriate native capabilities.
+- [ ] Browser support is checked for features the implementation depends on.
+- [ ] Images, fonts and scripts are loaded with appropriate performance priorities.
+- [ ] Layout space is reserved for media to reduce unexpected shifts.
+- [ ] SEO metadata and structured data, when applicable, reflect real page content.
+- [ ] Untrusted data is handled safely and secrets are not exposed client-side.
+- [ ] Performance claims are supported by measurements under stated conditions.
 
 ## Engineering and continuity
 
