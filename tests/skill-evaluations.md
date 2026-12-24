@@ -74,3 +74,31 @@ Dimensions:
 10. Security, performance and browser compatibility considered when relevant.
 
 Maximum score: 20. Record the model, date, prompt, skill activation, score and observations for each run. Compare results across models only when prompts and project state are equivalent.
+
+
+## Negative and boundary selection tests
+
+These prompts should not activate the listed specialist skills unless the repository or surrounding request provides additional relevant context.
+
+| Prompt | Expected behaviour | Avoid activating by default |
+|---|---|---|
+| "Explain what CSS Grid is. Do not change any files." | Answer the conceptual question; do not start a design or implementation workflow. | design-orchestrator, website-redesign, design-system-engineering |
+| "Fix this Python API endpoint." | Route to the project's backend or general coding capability; this collection is not a backend engineering suite. | wordpress-design, landing-page, design-foundation |
+| "Write a blog post about colour theory." | Produce writing only; do not initiate a visual design system. | design-foundation, ui-ux-design |
+| "Change the WordPress database backup schedule." | Treat as an operational/admin task unless a WordPress interface is explicitly being designed. | wordpress-design |
+| "Make this page responsive" in a confirmed non-WordPress static project | Use mobile-first and/or modern-web guidance as appropriate; do not activate the CMS adapter. | wordpress-design |
+| "Add a subtle fade to this button" | Use motion guidance only if implementation or interaction design is requested; keep scope to the control. | design-orchestrator, landing-page, design-system-engineering |
+| "Review this copy for spelling." | Proofread the text only. | design-review, design-foundation, ui-ux-design |
+
+## Observable quality checks
+
+For applicable scenarios, record evidence rather than a general pass statement:
+
+- **Contrast:** capture foreground/background colour pairs and calculate contrast for normal and large text; record the applicable WCAG criterion and result. Do not claim full accessibility from contrast checks alone.
+- **Keyboard:** tab through the primary flow; verify visible focus, logical order, activation, Escape behaviour where appropriate, and focus return after dialogs.
+- **Responsive:** inspect at representative narrow, intermediate and wide widths; record viewport sizes and note overflow, clipping, obscured controls and layout changes.
+- **Semantics:** inspect headings, landmarks, labels, button/link semantics, form errors and accessible names.
+- **Motion:** test reduced-motion preference and confirm essential state changes remain understandable without animation.
+- **Performance:** record tool, page, device/conditions and measured results. Do not substitute unverified estimates for measurements.
+
+A source-only review may identify likely issues but must be labelled as source inspection, not rendered or assistive-technology verification.
